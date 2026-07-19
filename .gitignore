@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+.ruff_cache/
+.mypy_cache/
+.lintgate/
+.claude/
+.playwright-mcp/
+.env
+*.key
+*.pem
+secrets.*
+*.zip
+data/results/

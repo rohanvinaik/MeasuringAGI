@@ -1,0 +1,10 @@
+{
+  "id": "rohanvinaik/enhanced-metacognitive-profiler",
+  "title": "Enhanced Metacognitive Profiling via Behavioral Holography",
+  "code_file": "enhanced_kaggle_profiler.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true
+}

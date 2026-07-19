@@ -1,0 +1,10 @@
+{
+  "id": "rohanvinaik/metacognitive-profiling-benchmark",
+  "title": "Metacognitive Profiling Benchmark",
+  "code_file": "final_benchmark.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true
+}

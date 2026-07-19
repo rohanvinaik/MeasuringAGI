@@ -1,0 +1,92 @@
+{
+  "local/gpt-neo-125m": {
+    "source": "local",
+    "model_id": "EleutherAI/gpt-neo-125m",
+    "negative_sc_f1_strict": 0.3167,
+    "negative_sc_f1_valid": 0.5278,
+    "n_total": 10,
+    "n_valid": 6,
+    "n_malformed": 4
+  },
+  "local/pythia-70m": {
+    "source": "local",
+    "model_id": "EleutherAI/pythia-70m",
+    "negative_sc_f1_strict": 0.2024,
+    "negative_sc_f1_valid": 0.6746,
+    "n_total": 10,
+    "n_valid": 3,
+    "n_malformed": 7
+  },
+  "local/pythia-160m": {
+    "source": "local",
+    "model_id": "EleutherAI/pythia-160m",
+    "negative_sc_f1_strict": 0.24,
+    "negative_sc_f1_valid": 0.48,
+    "n_total": 10,
+    "n_valid": 5,
+    "n_malformed": 5
+  },
+  "local/pythia-410m": {
+    "source": "local",
+    "model_id": "EleutherAI/pythia-410m",
+    "negative_sc_f1_strict": 0.7286,
+    "negative_sc_f1_valid": 0.7286,
+    "n_total": 10,
+    "n_valid": 10,
+    "n_malformed": 0
+  },
+  "local/qwen2.5-0.5b-instruct": {
+    "source": "local",
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "negative_sc_f1_strict": 0.6938,
+    "negative_sc_f1_valid": 0.6938,
+    "n_total": 10,
+    "n_valid": 10,
+    "n_malformed": 0
+  },
+  "local/tinyllama-1.1b-chat-v1.0": {
+    "source": "local",
+    "model_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "negative_sc_f1_strict": 0.1667,
+    "negative_sc_f1_valid": 0.5556,
+    "n_total": 10,
+    "n_valid": 3,
+    "n_malformed": 7
+  },
+  "local/distilgpt2": {
+    "source": "local",
+    "model_id": "distilgpt2",
+    "negative_sc_f1_strict": 0.15,
+    "negative_sc_f1_valid": 0.5,
+    "n_total": 10,
+    "n_valid": 3,
+    "n_malformed": 7
+  },
+  "local/gpt2": {
+    "source": "local",
+    "model_id": "gpt2",
+    "negative_sc_f1_strict": 0.2833,
+    "negative_sc_f1_valid": 0.5667,
+    "n_total": 10,
+    "n_valid": 5,
+    "n_malformed": 5
+  },
+  "local/gpt2-medium": {
+    "source": "local",
+    "model_id": "gpt2-medium",
+    "negative_sc_f1_strict": 0.1667,
+    "negative_sc_f1_valid": 0.4167,
+    "n_total": 10,
+    "n_valid": 4,
+    "n_malformed": 6
+  },
+  "local/dialogpt-small": {
+    "source": "local",
+    "model_id": "microsoft/DialoGPT-small",
+    "negative_sc_f1_strict": 0.0,
+    "negative_sc_f1_valid": null,
+    "n_total": 10,
+    "n_valid": 0,
+    "n_malformed": 10
+  }
+}

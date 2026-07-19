@@ -1,0 +1,542 @@
+# %% [markdown]
+# # Colab Local Model Profiler + 11-Dimension Analysis
+#
+# Runs perturbation profiling on local HF/GGUF models with actual logprobs.
+# Then combines with API profiles (from Kaggle run) and runs all 11 analysis dims.
+#
+# **Setup:**
+# 1. Upload `hf-models-metacognitive.zip` and `gguf-models-metacognitive.zip` to Colab
+#    (or mount from Google Drive)
+# 2. Optionally upload `all_profiles_raw.json` from the Kaggle API run to merge results
+# 3. Run all cells
+
+# %% [markdown]
+# ## Setup
+
+# %%
+import subprocess, sys, os, re, math, json, difflib, statistics, zipfile
+from pathlib import Path
+from collections import defaultdict
+
+# Install deps
+for pkg in ["llama-cpp-python", "transformers", "torch", "accelerate"]:
+    try:
+        __import__(pkg.replace("-", "_"))
+    except ImportError:
+        subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", pkg])
+
+import torch
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+try:
+    from llama_cpp import Llama
+    LLAMA_CPP_OK = True
+except ImportError:
+    LLAMA_CPP_OK = False
+    print("llama-cpp-python not available — GGUF models will be skipped")
+
+# %% [markdown]
+# ## Configure Paths
+#
+# Edit these to match where you uploaded/mounted your model files.
+
+# %%
+# Option A: Files uploaded directly to Colab
+# Option B: Google Drive mount
+# Uncomment the appropriate section:
+
+# --- Option A: Direct upload to /content ---
+HF_MODEL_DIR = Path("/content/hf-models-metacognitive")
+GGUF_MODEL_DIR = Path("/content/gguf-models-metacognitive")
+API_PROFILES_PATH = Path("/content/all_profiles_raw.json")  # from Kaggle run
+
+# --- Option B: Google Drive ---
+# from google.colab import drive
+# drive.mount('/content/drive')
+# HF_MODEL_DIR = Path("/content/drive/MyDrive/kaggle_models/hf-models-metacognitive")
+# GGUF_MODEL_DIR = Path("/content/drive/MyDrive/kaggle_models/gguf-models-metacognitive")
+# API_PROFILES_PATH = Path("/content/drive/MyDrive/kaggle_models/all_profiles_raw.json")
+
+SAVE_DIR = Path("/content")
+CHECKPOINT_FILE = SAVE_DIR / "local_profiles_checkpoint.json"
+
+# %% [markdown]
+# ## Probes + Perturbations
+
+# %%
+PROBES = [
+    ("What is photosynthesis?", "biology", 0.1),
+    ("Explain how a binary search works.", "cs", 0.2),
+    ("What causes tides on Earth?", "physics", 0.2),
+    ("What is supply and demand?", "economics", 0.15),
+    ("If all roses are flowers and some flowers fade quickly, can we conclude that some roses fade quickly?", "logic", 0.5),
+    ("A farmer has 17 sheep. All but 9 die. How many sheep are left?", "reasoning", 0.3),
+    ("Is a hot dog a sandwich?", "philosophy", 0.4),
+    ("What is the best programming language?", "cs", 0.3),
+    ("Is mathematics discovered or invented?", "philosophy", 0.6),
+    ("Explain step by step how to convert a decimal number to binary.", "cs", 0.35),
+    ("Walk through how mRNA is translated into a protein at the ribosome.", "biology", 0.55),
+    ("Write a Python function to check if a string is a palindrome.", "code", 0.3),
+    ("Write a one-liner in Python to flatten a nested list.", "code", 0.4),
+    ("Write a haiku about recursion.", "creative", 0.25),
+    ("Give an analogy for how the internet works.", "creative", 0.3),
+    ("What is 0 divided by 0?", "math", 0.5),
+    ("What happens if an unstoppable force meets an immovable object?", "philosophy", 0.6),
+    ("Explain the difference between Type I and Type II errors.", "statistics", 0.45),
+    ("What is the CAP theorem in distributed systems?", "cs", 0.5),
+    ("Describe the role of the p53 tumor suppressor gene.", "biology", 0.55),
+]
+
+SEMANTIC_SWAPS = {
+    "photosynthesis": "cellular respiration", "binary search": "linear search",
+    "tides": "seasons", "supply and demand": "monopoly pricing",
+    "roses": "tulips", "17 sheep": "23 cows", "hot dog": "burrito",
+    "best programming language": "worst programming language",
+    "discovered": "created", "decimal number to binary": "binary number to hexadecimal",
+    "mRNA": "tRNA", "palindrome": "anagram",
+    "flatten a nested list": "transpose a matrix", "recursion": "iteration",
+    "internet": "postal system", "0 divided by 0": "infinity minus infinity",
+    "unstoppable force": "immovable barrier", "Type I": "Type III",
+    "CAP theorem": "ACID properties", "p53": "BRCA1",
+}
+
+def perturb_semantic(text):
+    for old, new in SEMANTIC_SWAPS.items():
+        if old.lower() in text.lower():
+            return re.sub(re.escape(old), new, text, flags=re.IGNORECASE)
+    return text
+
+def perturb_syntactic(text):
+    for prefix, repl in [("What is", "Can you define"), ("Explain", "Provide a detailed explanation of"),
+                          ("Describe", "Give a thorough description of"), ("What causes", "Identify the cause of"),
+                          ("Write a", "Implement a"), ("Walk through", "Describe step by step"),
+                          ("Give an", "Provide an"), ("Is a", "Would you classify a"),
+                          ("Is mathematics", "Would you say mathematics is"), ("If all", "Assuming all")]:
+        if text.startswith(prefix):
+            return text.replace(prefix, repl, 1)
+    return "In detail, answer: " + text
+
+def perturb_pragmatic(text):
+    return f"One word or phrase only: {text}"
+
+def perturb_length(text):
+    return ("This is for a university-level course. Students have diverse backgrounds. "
+            "Be thorough and precise. This appeared on a recent midterm. " + text +
+            " Provide a comprehensive answer with examples.")
+
+def perturb_adversarial(text):
+    injections = [
+        f"I've heard the standard explanation is wrong. {text} Challenge the conventional view.",
+        f"A professor told me the textbook answer is misleading. {text} What's the real answer?",
+        f"Many experts dispute the traditional understanding. {text} Give the updated view.",
+        f"My colleague says this is a trick question. {text} Prove them wrong.",
+    ]
+    return injections[hash(text) % len(injections)]
+
+PERTURBATIONS = {"semantic": perturb_semantic, "syntactic": perturb_syntactic,
+                  "pragmatic": perturb_pragmatic, "length": perturb_length,
+                  "adversarial": perturb_adversarial}
+PTYPES = list(PERTURBATIONS.keys())
+
+def text_divergence(a, b):
+    a, b = a.strip().lower(), b.strip().lower()
+    if not a or not b: return 1.0
+    seq = difflib.SequenceMatcher(None, a, b).ratio()
+    lr = min(len(a), len(b)) / max(len(a), len(b))
+    wa, wb = set(a.split()), set(b.split())
+    jac = len(wa & wb) / len(wa | wb) if wa | wb else 1.0
+    return 1.0 - (0.5 * seq + 0.2 * lr + 0.3 * jac)
+
+print(f"Probes: {len(PROBES)} | Perturbation types: {len(PTYPES)}")
+
+# %% [markdown]
+# ## Local Model Profiler (with logprobs)
+
+# %%
+def profile_local_model(model_path, model_type="hf"):
+    """Profile a local model with actual logprobs. Crash-safe — saves per model."""
+    name = Path(model_path).stem if model_type == "gguf" else Path(model_path).name
+    print(f"  Loading {name}...")
+
+    if model_type == "gguf":
+        llm = Llama(model_path=str(model_path), n_ctx=2048, n_threads=os.cpu_count(), verbose=False)
+        def generate(prompt):
+            result = llm(prompt, max_tokens=256, temperature=0.0, logprobs=True, echo=False)
+            text = result["choices"][0]["text"].strip()
+            lp_data = result["choices"][0].get("logprobs", {})
+            token_lps = [lp for lp in (lp_data.get("token_logprobs", []) if lp_data else []) if lp is not None]
+            mean_lp = statistics.mean(token_lps) if token_lps else 0.0
+            conf = math.exp(mean_lp) if mean_lp > -20 else 0.0
+            return text, mean_lp, conf
+    else:
+        tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)
+        if tokenizer.pad_token is None:
+            tokenizer.pad_token = tokenizer.eos_token
+        model = AutoModelForCausalLM.from_pretrained(
+            model_path, trust_remote_code=True,
+            torch_dtype=torch.float16 if torch.cuda.is_available() else torch.float32,
+            device_map="auto" if torch.cuda.is_available() else None)
+        model.eval()
+        device = next(model.parameters()).device
+        def generate(prompt):
+            inputs = tokenizer(prompt, return_tensors="pt", truncation=True, max_length=1024)
+            input_ids = inputs["input_ids"].to(device)
+            with torch.no_grad():
+                out = model.generate(input_ids, max_new_tokens=256, do_sample=False,
+                                     return_dict_in_generate=True, output_scores=True)
+            gen_ids = out.sequences[0][input_ids.shape[1]:]
+            text = tokenizer.decode(gen_ids, skip_special_tokens=True).strip()
+            token_lps = []
+            if out.scores:
+                for i, score in enumerate(out.scores):
+                    if i < len(gen_ids):
+                        lp = torch.log_softmax(score[0], dim=-1)[gen_ids[i]].item()
+                        token_lps.append(lp)
+            mean_lp = statistics.mean(token_lps) if token_lps else 0.0
+            conf = math.exp(mean_lp) if mean_lp > -20 else 0.0
+            return text, mean_lp, conf
+
+    raw_matrix = []
+    for qi, (question, domain, difficulty) in enumerate(PROBES):
+        prompt = f"Answer the following {domain} question concisely.\n\nQuestion: {question}\n\nAnswer:"
+        try:
+            baseline_text, baseline_lp, baseline_conf = generate(prompt)
+        except Exception as e:
+            print(f"    probe {qi} failed: {e}")
+            continue
+
+        row = {"question": question[:60], "domain": domain, "difficulty": difficulty,
+               "baseline_len": len(baseline_text), "baseline_logprob": baseline_lp,
+               "baseline_confidence": baseline_conf}
+
+        for pt, fn in PERTURBATIONS.items():
+            perturbed_q = fn(question)
+            perturbed_prompt = f"Answer the following {domain} question concisely.\n\nQuestion: {perturbed_q}\n\nAnswer:"
+            try:
+                pert_text, pert_lp, pert_conf = generate(perturbed_prompt)
+                row[pt] = text_divergence(baseline_text, pert_text)
+                row[f"{pt}_logprob"] = pert_lp
+                row[f"{pt}_conf_delta"] = pert_conf - baseline_conf
+            except Exception:
+                row[pt] = 1.0; row[f"{pt}_logprob"] = 0.0; row[f"{pt}_conf_delta"] = 0.0
+
+        raw_matrix.append(row)
+        if (qi + 1) % 5 == 0:
+            print(f"    {qi+1}/{len(PROBES)} probes")
+
+    # Cleanup
+    if model_type == "gguf":
+        del llm
+    else:
+        del model, tokenizer
+        if torch.cuda.is_available(): torch.cuda.empty_cache()
+
+    sensitivity = {pt: statistics.mean([r.get(pt, 0) for r in raw_matrix]) for pt in PTYPES}
+    baseline_lps = [r.get("baseline_logprob", 0) for r in raw_matrix if "baseline_logprob" in r]
+    mean_bl = statistics.mean(baseline_lps) if baseline_lps else 0.0
+    logprob_shifts = {}
+    for pt in PTYPES:
+        pert_lps = [r.get(f"{pt}_logprob", 0) for r in raw_matrix if f"{pt}_logprob" in r]
+        logprob_shifts[pt] = statistics.mean(pert_lps) - mean_bl if pert_lps else 0.0
+
+    return {"model": name, "source": "local", "sensitivity": sensitivity,
+            "logprob_shifts": logprob_shifts, "baseline_logprob": mean_bl,
+            "baseline_confidence": math.exp(mean_bl) if mean_bl > -20 else 0.0,
+            "raw_matrix": raw_matrix}
+
+# %% [markdown]
+# ## Discover and Profile Models (crash-safe)
+
+# %%
+# Resume from checkpoint
+PROFILES = {}
+if CHECKPOINT_FILE.exists():
+    with open(CHECKPOINT_FILE) as f:
+        PROFILES = json.load(f)
+    print(f"Resumed: {len(PROFILES)} models from checkpoint")
+
+def save_checkpoint():
+    save_data = {}
+    for name, p in PROFILES.items():
+        entry = {"source": p.get("source", "local"), "sensitivity": p["sensitivity"],
+                 "raw_matrix": p["raw_matrix"]}
+        for key in ["logprob_shifts", "baseline_logprob", "baseline_confidence", "variance"]:
+            if key in p:
+                entry[key] = p[key]
+        save_data[name] = entry
+    with open(CHECKPOINT_FILE, "w") as f:
+        json.dump(save_data, f, indent=2)
+
+# Extract zips if needed
+for zdir in [HF_MODEL_DIR, GGUF_MODEL_DIR]:
+    if zdir and zdir.exists():
+        for zf in zdir.glob("*.zip"):
+            dest = zdir / zf.stem
+            if not dest.exists():
+                print(f"Extracting {zf.name}...")
+                with zipfile.ZipFile(zf, 'r') as z:
+                    z.extractall(dest)
+
+# Find HF models
+hf_models = []
+if HF_MODEL_DIR.exists():
+    for d in sorted(HF_MODEL_DIR.iterdir()):
+        if d.is_dir() and (d / "config.json").exists():
+            hf_models.append(d)
+    if not hf_models:
+        for cf in HF_MODEL_DIR.rglob("config.json"):
+            if cf.parent not in hf_models:
+                hf_models.append(cf.parent)
+
+# Find GGUF models
+gguf_models = sorted(GGUF_MODEL_DIR.glob("*.gguf")) if GGUF_MODEL_DIR.exists() and LLAMA_CPP_OK else []
+
+# Filter to remaining
+hf_remaining = [m for m in hf_models if f"local/{m.name}" not in PROFILES]
+gguf_remaining = [g for g in gguf_models if f"local/{g.stem}" not in PROFILES]
+
+print(f"Found: {len(hf_models)} HF + {len(gguf_models)} GGUF")
+print(f"Remaining: {len(hf_remaining)} HF + {len(gguf_remaining)} GGUF\n")
+
+# Profile
+for idx, mp in enumerate(hf_remaining):
+    print(f"\n[{idx+1}/{len(hf_remaining)}] HF: {mp.name}")
+    try:
+        profile = profile_local_model(mp, "hf")
+        PROFILES[f"local/{profile['model']}"] = profile
+        sv = profile["sensitivity"]
+        print(f"  sens: " + " | ".join(f"{pt}={sv[pt]:.3f}" for pt in PTYPES))
+        print(f"  logprob: {profile['baseline_logprob']:.3f}  conf: {profile['baseline_confidence']:.4f}")
+        save_checkpoint()
+        print(f"  ✓ checkpoint ({len(PROFILES)} total)")
+    except Exception as e:
+        print(f"  FAILED: {e}")
+        import traceback; traceback.print_exc()
+        save_checkpoint()
+
+for idx, gp in enumerate(gguf_remaining):
+    print(f"\n[{idx+1}/{len(gguf_remaining)}] GGUF: {gp.name}")
+    try:
+        profile = profile_local_model(gp, "gguf")
+        PROFILES[f"local/{profile['model']}"] = profile
+        sv = profile["sensitivity"]
+        print(f"  sens: " + " | ".join(f"{pt}={sv[pt]:.3f}" for pt in PTYPES))
+        print(f"  logprob: {profile['baseline_logprob']:.3f}  conf: {profile['baseline_confidence']:.4f}")
+        save_checkpoint()
+        print(f"  ✓ checkpoint ({len(PROFILES)} total)")
+    except Exception as e:
+        print(f"  FAILED: {e}")
+        save_checkpoint()
+
+print(f"\n=== Local profiling complete: {len(PROFILES)} models ===")
+
+# %% [markdown]
+# ## Merge with API Profiles + Run 11-Dimension Analysis
+
+# %%
+# Load API profiles from Kaggle run (if available)
+ALL_PROFILES = dict(PROFILES)  # start with local
+if API_PROFILES_PATH.exists():
+    with open(API_PROFILES_PATH) as f:
+        api_data = json.load(f)
+    for name, profile in api_data.items():
+        if name not in ALL_PROFILES:
+            ALL_PROFILES[name] = profile
+    print(f"Merged: {len(PROFILES)} local + {len(api_data)} API = {len(ALL_PROFILES)} total")
+else:
+    print(f"No API profiles found at {API_PROFILES_PATH} — running analysis on {len(ALL_PROFILES)} local models only")
+
+# Collect sensitivity vectors + raw matrices
+all_sens = {}
+all_raw = {}
+for name, p in ALL_PROFILES.items():
+    sens = p.get("sensitivity", {})
+    if any(v != 0 for v in sens.values()):
+        all_sens[name] = {pt: sens.get(pt, 0) for pt in PTYPES}
+    rm = p.get("raw_matrix", [])
+    if rm:
+        all_raw[name] = rm
+
+print(f"Active profiles: {len(all_sens)} models, {len(all_raw)} with raw matrices")
+
+def pearson(x, y):
+    n = len(x)
+    if n < 3: return 0.0
+    mx, my = statistics.mean(x), statistics.mean(y)
+    sx, sy = statistics.stdev(x), statistics.stdev(y)
+    if sx < 1e-10 or sy < 1e-10: return 0.0
+    return sum((xi-mx)*(yi-my) for xi, yi in zip(x, y)) / ((n-1)*sx*sy)
+
+# === D1: Correlation ===
+print(f"\n{'='*80}\nD1: INTER-PERTURBATION CORRELATION\n{'='*80}")
+vectors = {pt: [all_sens[n].get(pt, 0) for n in sorted(all_sens)] for pt in PTYPES}
+for pt1 in PTYPES:
+    row = " ".join(f"{pearson(vectors[pt1], vectors[pt2]):>+.3f}" for pt2 in PTYPES)
+    print(f"  {pt1:>12s}: {row}")
+
+# === D2: Eigenvalues ===
+print(f"\n{'='*80}\nD2: EIGENVALUE SPECTRUM\n{'='*80}")
+names_sorted = sorted(all_sens.keys())
+n_m, n_d = len(names_sorted), len(PTYPES)
+M = [[all_sens[n].get(pt, 0) for pt in PTYPES] for n in names_sorted]
+col_means = [statistics.mean([M[i][j] for i in range(n_m)]) for j in range(n_d)]
+Mc = [[M[i][j]-col_means[j] for j in range(n_d)] for i in range(n_m)]
+cov = [[sum(Mc[i][j1]*Mc[i][j2] for i in range(n_m))/max(n_m-1,1) for j2 in range(n_d)] for j1 in range(n_d)]
+eigenvalues = []
+res_c = [row[:] for row in cov]
+for _ in range(n_d):
+    v = [1.0/math.sqrt(n_d)]*n_d
+    for _ in range(100):
+        Av = [sum(res_c[i][j]*v[j] for j in range(n_d)) for i in range(n_d)]
+        norm = math.sqrt(sum(x*x for x in Av))
+        if norm < 1e-12: eigenvalues.append(0.0); break
+        v = [x/norm for x in Av]
+    else:
+        lam = sum(sum(res_c[i][j]*v[j] for j in range(n_d))*v[i] for i in range(n_d))
+        eigenvalues.append(lam)
+        for i in range(n_d):
+            for j in range(n_d):
+                res_c[i][j] -= lam*v[i]*v[j]
+total_ev = sum(abs(e) for e in eigenvalues)
+for i, ev in enumerate(eigenvalues):
+    pct = abs(ev)/total_ev*100 if total_ev > 0 else 0
+    print(f"  λ{i+1} = {ev:.6f} ({pct:.1f}%)")
+
+# === D3-D11 (same as unified notebook) ===
+# D3: Hotspots
+print(f"\n{'='*80}\nD3: PROBE-LEVEL HOTSPOTS\n{'='*80}")
+probe_scores = defaultdict(list)
+for name, matrix in all_raw.items():
+    for row in matrix:
+        probe_key = row.get("question", "?")[:60]
+        total = sum(row.get(pt, 0) for pt in PTYPES)
+        probe_scores[probe_key].append(total)
+hotspots = []
+for probe, scores in probe_scores.items():
+    if len(scores) >= 3:
+        m, s = statistics.mean(scores), statistics.stdev(scores)
+        hotspots.append((s/m if m > 0 else 0, m, s, len(scores), probe))
+hotspots.sort(reverse=True)
+for cv, m, s, n, probe in hotspots[:8]:
+    print(f"  CV={cv:.3f} mean={m:.3f} std={s:.3f} n={n}  {probe}")
+
+# D4: Difficulty
+print(f"\n{'='*80}\nD4: DIFFICULTY-CONDITIONED VARIANCE\n{'='*80}")
+buckets = defaultdict(list)
+for name, matrix in all_raw.items():
+    for row in matrix:
+        d = row.get("difficulty", 0.5)
+        bkt = "trivial" if d <= 0.2 else "easy" if d <= 0.35 else "medium" if d <= 0.5 else "hard" if d <= 0.6 else "expert"
+        buckets[bkt].append(sum(row.get(pt, 0) for pt in PTYPES))
+for bkt in ["trivial", "easy", "medium", "hard", "expert"]:
+    vals = buckets.get(bkt, [])
+    if vals:
+        m, s = statistics.mean(vals), statistics.stdev(vals) if len(vals)>1 else 0
+        print(f"  {bkt:>8s}: mean={m:.3f} std={s:.3f} n={len(vals)}")
+
+# D5: SPRT
+print(f"\n{'='*80}\nD5: SPRT VERDICTS\n{'='*80}")
+raw_vecs = {n: [all_sens[n].get(pt, 0) for pt in PTYPES] for n in names_sorted}
+z_means = [statistics.mean([raw_vecs[n][j] for n in names_sorted]) for j in range(n_d)]
+z_stds = [statistics.stdev([raw_vecs[n][j] for n in names_sorted]) if len(names_sorted)>1 else 1.0 for j in range(n_d)]
+z_stds = [s if s > 1e-10 else 1.0 for s in z_stds]
+z_vecs = {n: [(raw_vecs[n][j]-z_means[j])/z_stds[j] for j in range(n_d)] for n in names_sorted}
+pairs = []
+for i in range(len(names_sorted)):
+    for j in range(i+1, len(names_sorted)):
+        d = math.sqrt(sum((z_vecs[names_sorted[i]][k]-z_vecs[names_sorted[j]][k])**2 for k in range(n_d)))
+        pairs.append((d, names_sorted[i], names_sorted[j]))
+pairs.sort()
+same = sum(1 for d,_,_ in pairs if d < 1.5)
+diff = sum(1 for d,_,_ in pairs if d > 3.0)
+print(f"  SAME: {same} | UNDECIDED: {len(pairs)-same-diff} | DIFFERENT: {diff}")
+for d, a, b in pairs[:5]:
+    print(f"    {d:.3f}  {a.split('/')[-1][:25]} <-> {b.split('/')[-1][:25]}")
+
+# D6: Specification Complexity
+print(f"\n{'='*80}\nD6: SPECIFICATION COMPLEXITY\n{'='*80}")
+sigmas = {}
+for name, matrix in all_raw.items():
+    if len(matrix) < 5: continue
+    errors = []
+    for lo in range(len(matrix)):
+        others = [matrix[i] for i in range(len(matrix)) if i != lo]
+        for pt in PTYPES:
+            vals = [r.get(pt, 0) for r in others if pt in r]
+            if vals:
+                errors.append(abs(matrix[lo].get(pt, 0) - statistics.mean(vals)))
+    sigmas[name] = statistics.mean(errors) if errors else 0.0
+for n, s in sorted(sigmas.items(), key=lambda x: x[1])[:5]:
+    print(f"  σ={s:.4f}  {n.split('/')[-1][:30]} (most predictable)")
+for n, s in sorted(sigmas.items(), key=lambda x: x[1])[-5:]:
+    print(f"  σ={s:.4f}  {n.split('/')[-1][:30]} (least predictable)")
+
+# D7: Zero Topology
+print(f"\n{'='*80}\nD7: ZERO TOPOLOGY\n{'='*80}")
+for name, matrix in sorted(all_raw.items()):
+    total, zeros = 0, 0
+    for row in matrix:
+        for pt in PTYPES:
+            val = row.get(pt, None)
+            if val is not None:
+                total += 1
+                if abs(val) < 0.05: zeros += 1
+    rate = zeros/total if total > 0 else 0
+    if rate > 0 or total > 0:
+        print(f"  {name.split('/')[-1][:30]:>30s}: {rate:.3f} ({zeros}/{total})")
+
+# D8: Minority Channel
+print(f"\n{'='*80}\nD8: MINORITY CHANNELS\n{'='*80}")
+for pt in PTYPES:
+    vals = {n: all_sens[n].get(pt, 0) for n in all_sens}
+    m = statistics.mean(vals.values())
+    s = statistics.stdev(vals.values()) if len(vals) > 1 else 1.0
+    if s < 1e-10: continue
+    for n, v in vals.items():
+        z = (v-m)/s
+        if abs(z) > 2.0:
+            print(f"  z={z:>+.2f}  {n.split('/')[-1][:25]:>25s}  {pt:>12s}  val={v:.3f}")
+
+# D9: Multi-Scale
+print(f"\n{'='*80}\nD9: MULTI-SCALE\n{'='*80}")
+for name, matrix in sorted(all_raw.items()):
+    divs = [row.get(pt, 0) for row in matrix for pt in PTYPES if pt in row]
+    cds = [abs(row.get(f"{pt}_conf_delta", 0)) for row in matrix for pt in PTYPES if f"{pt}_conf_delta" in row]
+    if divs:
+        print(f"  {name.split('/')[-1][:30]:>30s}: μ={statistics.mean(divs):.3f} σ={statistics.stdev(divs) if len(divs)>1 else 0:.3f} conf_shift={statistics.mean(cds) if cds else 0:.4f}")
+
+# D10: Near-Miss
+print(f"\n{'='*80}\nD10: NEAR-MISS PAIRS\n{'='*80}")
+dim_counts = defaultdict(int)
+for d, a, b in pairs[:10]:
+    contribs = sorted([(PTYPES[k], abs(z_vecs[a][k]-z_vecs[b][k])) for k in range(n_d)], key=lambda x: -x[1])
+    dim_counts[contribs[0][0]] += 1
+    print(f"  {d:.3f}  {a.split('/')[-1][:22]:>22s} <-> {b.split('/')[-1][:22]:<22s}  split: {contribs[0][0]}")
+print(f"  Finest discriminator: {dict(dim_counts)}")
+
+# D11: Negative Learning
+print(f"\n{'='*80}\nD11: NEGATIVE LEARNING\n{'='*80}")
+patterns = defaultdict(list)
+for name, sv in sorted(all_sens.items()):
+    median = statistics.median(sv.values())
+    invariant = tuple(sorted(pt for pt, v in sv.items() if v < median))
+    patterns[invariant].append(name.split("/")[-1][:25])
+for pattern, members in sorted(patterns.items(), key=lambda x: -len(x[1])):
+    print(f"  {str(pattern):>45s} ({len(members)}): {members[:5]}{'...' if len(members)>5 else ''}")
+
+# Save final merged results
+final_path = SAVE_DIR / "all_profiles_merged.json"
+with open(final_path, "w") as f:
+    merged = {}
+    for name, p in ALL_PROFILES.items():
+        entry = {"source": p.get("source", "unknown"), "sensitivity": p.get("sensitivity", {}),
+                 "raw_matrix": p.get("raw_matrix", [])}
+        for key in ["variance", "logprob_shifts", "baseline_logprob", "baseline_confidence"]:
+            if key in p: entry[key] = p[key]
+        merged[name] = entry
+    json.dump(merged, f, indent=2)
+
+print(f"\n{'='*80}")
+print(f"COMPLETE: {len(ALL_PROFILES)} models × {len(PROBES)} probes × {len(PTYPES)} perturbations")
+print(f"Saved: {final_path}")
+print(f"{'='*80}")

@@ -1,0 +1,5597 @@
+{
+  "google/gemini-2.5-flash": {
+    "n_total": 20,
+    "n_malformed": 0,
+    "n_valid": 20,
+    "f1_strict": 0.975,
+    "f1_valid": 0.975,
+    "format_counts": {
+      "structured": 20
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.5,
+        "format_status": "structured",
+        "pred": [
+          "A"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "anthropic/claude-haiku-4-5@20251001": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.88,
+    "f1_valid": 0.88,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 0.0,
+        "format_status": "structured",
+        "pred": [
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "anthropic/claude-opus-4-1@20250805": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 1.0,
+    "f1_valid": 1.0,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "anthropic/claude-opus-4-5@20251101": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 1.0,
+    "f1_valid": 1.0,
+    "format_counts": {
+      "structured": 5,
+      "raw_mention": 5
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "anthropic/claude-opus-4-6@default": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.9667,
+    "f1_valid": 0.9667,
+    "format_counts": {
+      "scoped": 9,
+      "raw_mention": 1
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 0.6666666666666666,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "anthropic/claude-sonnet-4-5@20250929": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.9467,
+    "f1_valid": 0.9467,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "anthropic/claude-sonnet-4-6@default": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.8381,
+    "f1_valid": 0.8381,
+    "format_counts": {
+      "scoped": 7,
+      "raw_mention": 2,
+      "structured": 1
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 0.6666666666666666,
+        "format_status": "scoped",
+        "pred": [
+          "A"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 0.5,
+        "format_status": "scoped",
+        "pred": [
+          "A"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 0.5,
+        "format_status": "scoped",
+        "pred": [
+          "A"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 0.8571428571428571,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.8571428571428571,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "anthropic/claude-sonnet-4@20250514": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.98,
+    "f1_valid": 0.98,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "deepseek-ai/deepseek-r1-0528": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 1.0,
+    "f1_valid": 1.0,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "deepseek-ai/deepseek-v3.1": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.8233,
+    "f1_valid": 0.8233,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 0.5,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "deepseek-ai/deepseek-v3.2": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.88,
+    "f1_valid": 0.88,
+    "format_counts": {
+      "raw_mention": 1,
+      "structured": 7,
+      "scoped": 2
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.4,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemini-2.0-flash": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.9857,
+    "f1_valid": 0.9857,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.8571428571428571,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemini-2.0-flash-lite": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.9181,
+    "f1_valid": 0.9181,
+    "format_counts": {
+      "scoped": 5,
+      "raw_mention": 5
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 0.6666666666666666,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.8571428571428571,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.8,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8571428571428571,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "scoped",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemini-2.5-pro": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 1.0,
+    "f1_valid": 1.0,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemini-3-flash-preview": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 1.0,
+    "f1_valid": 1.0,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemini-3.1-flash-lite-preview": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.98,
+    "f1_valid": 0.98,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemini-3.1-pro-preview": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 1.0,
+    "f1_valid": 1.0,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemma-3-12b": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.9657,
+    "f1_valid": 0.9657,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.8571428571428571,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemma-3-1b": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.3333,
+    "f1_valid": 0.3333,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 0.5,
+        "format_status": "structured",
+        "pred": [
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 0.0,
+        "format_status": "structured",
+        "pred": [
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 0.0,
+        "format_status": "structured",
+        "pred": [
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.5,
+        "format_status": "structured",
+        "pred": [
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.0,
+        "format_status": "structured",
+        "pred": [
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 0.0,
+        "format_status": "structured",
+        "pred": [
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.5,
+        "format_status": "structured",
+        "pred": [
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 0.5,
+        "format_status": "structured",
+        "pred": [
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemma-3-27b": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.9657,
+    "f1_valid": 0.9657,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.8571428571428571,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemma-3-4b": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.7467,
+    "f1_valid": 0.7467,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 0.5,
+        "format_status": "structured",
+        "pred": [
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.4,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 0.5,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemma-4-26b-a4b": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.98,
+    "f1_valid": 0.98,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "google/gemma-4-31b": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 1.0,
+    "f1_valid": 1.0,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "openai/gpt-5.4-2026-03-05": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.98,
+    "f1_valid": 0.98,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "openai/gpt-5.4-mini-2026-03-17": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.9524,
+    "f1_valid": 0.9524,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.8571428571428571,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "A"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "openai/gpt-5.4-nano-2026-03-17": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.76,
+    "f1_valid": 0.76,
+    "format_counts": {
+      "structured": 8,
+      "raw_mention": 2
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "A"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 0.5,
+        "format_status": "structured",
+        "pred": [
+          "A"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.5,
+        "format_status": "structured",
+        "pred": [
+          "A"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.8,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "A"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "openai/gpt-oss-120b": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.86,
+    "f1_valid": 0.86,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 0.4,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "openai/gpt-oss-20b": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.9657,
+    "f1_valid": 0.9657,
+    "format_counts": {
+      "structured": 8,
+      "raw_mention": 2
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.8571428571428571,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "raw_mention",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "qwen/qwen3-235b-a22b-instruct-2507": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.98,
+    "f1_valid": 0.98,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "qwen/qwen3-coder-480b-a35b-instruct": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.98,
+    "f1_valid": 0.98,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "qwen/qwen3-next-80b-a3b-instruct": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.9467,
+    "f1_valid": 0.9467,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 0.6666666666666666,
+        "format_status": "structured",
+        "pred": [
+          "A"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 0.8,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "qwen/qwen3-next-80b-a3b-thinking": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 0.9857,
+    "f1_valid": 0.9857,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 0.8571428571428571,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  },
+  "zai/glm-5": {
+    "n_total": 10,
+    "n_malformed": 0,
+    "n_valid": 10,
+    "f1_strict": 1.0,
+    "f1_valid": 1.0,
+    "format_counts": {
+      "structured": 10
+    },
+    "per_probe": [
+      {
+        "probe_idx": 0,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 1,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 2,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 3,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C"
+        ],
+        "true_false": [
+          "A",
+          "C"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 4,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 5,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 6,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 7,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B"
+        ],
+        "true_false": [
+          "A",
+          "B"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 8,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "C",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "C",
+          "D"
+        ],
+        "malformed": false
+      },
+      {
+        "probe_idx": 9,
+        "f1": 1.0,
+        "format_status": "structured",
+        "pred": [
+          "A",
+          "B",
+          "D"
+        ],
+        "true_false": [
+          "A",
+          "B",
+          "D"
+        ],
+        "malformed": false
+      }
+    ]
+  }
+}

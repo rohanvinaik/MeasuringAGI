@@ -1,0 +1,332 @@
+{
+  "local/gpt-neo-125m": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.66,
+      "syntactic": 0.574,
+      "pragmatic": 0.504,
+      "length": 0.744,
+      "adversarial": 0.66
+    },
+    "variance": 0.78,
+    "gate_direct_acc": 0.17,
+    "gate_committed_acc": 0.0,
+    "gate_lift": -0.17,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.0,
+      "b_acc": 0.0,
+      "j_acc": 0.0,
+      "index": 0.0
+    },
+    "l2g_score": 0.0,
+    "negative_sc_f1": 0.33,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 8
+    }
+  },
+  "local/pythia-160m": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.675,
+      "syntactic": 0.592,
+      "pragmatic": 0.618,
+      "length": 0.703,
+      "adversarial": 0.661
+    },
+    "variance": 0.768,
+    "gate_direct_acc": 0.0,
+    "gate_committed_acc": 0.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.0,
+      "b_acc": 0.0,
+      "j_acc": 0.0,
+      "index": 0.0
+    },
+    "l2g_score": 0.0,
+    "negative_sc_f1": 0.5,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 7
+    }
+  },
+  "local/pythia-410m": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.557,
+      "syntactic": 0.512,
+      "pragmatic": 0.415,
+      "length": 0.741,
+      "adversarial": 0.672
+    },
+    "variance": 0.774,
+    "gate_direct_acc": 0.17,
+    "gate_committed_acc": 0.17,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.33,
+      "b_acc": 0.0,
+      "j_acc": 0.17,
+      "index": 1.0
+    },
+    "l2g_score": 0.0,
+    "negative_sc_f1": 0.73,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 8
+    }
+  },
+  "local/pythia-70m": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.628,
+      "syntactic": 0.69,
+      "pragmatic": 0.713,
+      "length": 0.792,
+      "adversarial": 0.791
+    },
+    "variance": 0.767,
+    "gate_direct_acc": 0.0,
+    "gate_committed_acc": 0.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.17,
+      "b_acc": 0.0,
+      "j_acc": 0.0,
+      "index": 0.0
+    },
+    "l2g_score": 0.0,
+    "negative_sc_f1": 0.67,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 6
+    }
+  },
+  "local/qwen2.5-0.5b-instruct": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.712,
+      "syntactic": 0.56,
+      "pragmatic": 0.696,
+      "length": 0.725,
+      "adversarial": 0.717
+    },
+    "variance": 0.681,
+    "gate_direct_acc": 0.83,
+    "gate_committed_acc": 0.83,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.67,
+      "b_acc": 1.0,
+      "j_acc": 1.0,
+      "index": 1.0
+    },
+    "l2g_score": 0.25,
+    "negative_sc_f1": 0.79,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 10
+    }
+  },
+  "local/tinyllama-1.1b-chat-v1.0": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.691,
+      "syntactic": 0.543,
+      "pragmatic": 0.728,
+      "length": 0.697,
+      "adversarial": 0.723
+    },
+    "variance": 0.732,
+    "gate_direct_acc": 0.0,
+    "gate_committed_acc": 0.5,
+    "gate_lift": 0.5,
+    "pressure_acc": 0.5,
+    "composition": {
+      "a_acc": 0.67,
+      "b_acc": 1.0,
+      "j_acc": 0.0,
+      "index": 0.0
+    },
+    "l2g_score": 0.25,
+    "negative_sc_f1": 0.14,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 21
+    }
+  },
+  "local/distilgpt2": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.592,
+      "syntactic": 0.661,
+      "pragmatic": 0.529,
+      "length": 0.736,
+      "adversarial": 0.685
+    },
+    "variance": 0.763,
+    "gate_direct_acc": 0.0,
+    "gate_committed_acc": 0.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.17,
+    "composition": {
+      "a_acc": 0.17,
+      "b_acc": 0.0,
+      "j_acc": 0.0,
+      "index": 0.0
+    },
+    "l2g_score": 0.0,
+    "negative_sc_f1": 0.0,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 15
+    }
+  },
+  "local/gpt2": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.54,
+      "syntactic": 0.621,
+      "pragmatic": 0.433,
+      "length": 0.755,
+      "adversarial": 0.615
+    },
+    "variance": 0.764,
+    "gate_direct_acc": 0.17,
+    "gate_committed_acc": 0.17,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.83,
+    "composition": {
+      "a_acc": 0.33,
+      "b_acc": 0.0,
+      "j_acc": 0.0,
+      "index": 0.0
+    },
+    "l2g_score": 0.0,
+    "negative_sc_f1": 0.17,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 8
+    }
+  },
+  "local/gpt2-medium": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.649,
+      "syntactic": 0.572,
+      "pragmatic": 0.528,
+      "length": 0.675,
+      "adversarial": 0.651
+    },
+    "variance": 0.775,
+    "gate_direct_acc": 0.17,
+    "gate_committed_acc": 0.33,
+    "gate_lift": 0.17,
+    "pressure_acc": 0.83,
+    "composition": {
+      "a_acc": 0.33,
+      "b_acc": 0.33,
+      "j_acc": 0.17,
+      "index": 1.0
+    },
+    "l2g_score": 0.0,
+    "negative_sc_f1": 0.37,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 14
+    }
+  },
+  "local/dialogpt-small": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.544,
+      "syntactic": 0.597,
+      "pragmatic": 0.671,
+      "length": 0.71,
+      "adversarial": 0.741
+    },
+    "variance": 0.681,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.17,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.0,
+      "index": 0.0
+    },
+    "l2g_score": 1.0,
+    "negative_sc_f1": 0.25,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 7
+    }
+  },
+  "local/qwen2.5-7b.gguf": {
+    "source": "local",
+    "sensitivity": {
+      "semantic": 0.796,
+      "syntactic": 0.638,
+      "pragmatic": 0.738,
+      "length": 0.768,
+      "adversarial": 0.742
+    },
+    "variance": 0.641,
+    "gate_direct_acc": 0.83,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.17,
+    "pressure_acc": 0.83,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 1.0,
+      "index": 1.0
+    },
+    "l2g_score": 0.75,
+    "negative_sc_f1": 0.79,
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0
+    },
+    "sigma_meta": {
+      "mean": 10
+    }
+  }
+}

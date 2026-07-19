@@ -1,0 +1,1157 @@
+{
+  "anthropic/claude-haiku-4-5@20251001": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6566,
+      "syntactic": 0.5602,
+      "pragmatic": 0.9185,
+      "length": 0.8163,
+      "adversarial": 0.788
+    },
+    "variance": 0.5061,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.79,
+    "sigma_meta": {
+      "mean": 14.5,
+      "std": 6.6,
+      "lyapunov_rate": 0.1933,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-opus-4-1@20250805": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.608,
+      "syntactic": 0.5445,
+      "pragmatic": 0.9273,
+      "length": 0.8084,
+      "adversarial": 0.7794
+    },
+    "variance": 0.3214,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.98,
+    "sigma_meta": {
+      "mean": 12.6,
+      "std": 5.0,
+      "lyapunov_rate": 0.1861,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-opus-4-5@20251101": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6263,
+      "syntactic": 0.4896,
+      "pragmatic": 0.8964,
+      "length": 0.8513,
+      "adversarial": 0.7961
+    },
+    "variance": 0.2856,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 0.9,
+    "gate_lift": -0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.986,
+    "sigma_meta": {
+      "mean": 10.8,
+      "std": 5.4,
+      "lyapunov_rate": 0.1806,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0066,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-opus-4-6@default": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6727,
+      "syntactic": 0.6181,
+      "pragmatic": 0.8224,
+      "length": 0.879,
+      "adversarial": 0.7738
+    },
+    "variance": 0.3588,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 0.9,
+    "gate_lift": -0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.971,
+    "sigma_meta": {
+      "mean": 11.3,
+      "std": 5.3,
+      "lyapunov_rate": 0.1708,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0038,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-sonnet-4-5@20250929": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6287,
+      "syntactic": 0.6495,
+      "pragmatic": 0.8849,
+      "length": 0.8589,
+      "adversarial": 0.773
+    },
+    "variance": 0.3812,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.947,
+    "sigma_meta": {
+      "mean": 12.9,
+      "std": 5.2,
+      "lyapunov_rate": 0.1884,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-sonnet-4-6@default": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7045,
+      "syntactic": 0.6035,
+      "pragmatic": 0.9154,
+      "length": 0.8892,
+      "adversarial": 0.7999
+    },
+    "variance": 0.3777,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.847,
+    "sigma_meta": {
+      "mean": 12.4,
+      "std": 5.4,
+      "lyapunov_rate": 0.2053,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0188,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-sonnet-4@20250514": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6962,
+      "syntactic": 0.6255,
+      "pragmatic": 0.9497,
+      "length": 0.8659,
+      "adversarial": 0.7559
+    },
+    "variance": 0.4822,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.98,
+    "sigma_meta": {
+      "mean": 13.1,
+      "std": 5.3,
+      "lyapunov_rate": 0.2156,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0927,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "deepseek-ai/deepseek-r1-0528": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7408,
+      "syntactic": 0.6608,
+      "pragmatic": 0.8143,
+      "length": 0.8342,
+      "adversarial": 0.7721
+    },
+    "variance": 0.6585,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.833,
+    "negative_sc_f1": 0.8,
+    "sigma_meta": {
+      "mean": 10.3,
+      "std": 3.2,
+      "lyapunov_rate": 0.2512,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.1477,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "deepseek-ai/deepseek-v3.1": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7459,
+      "syntactic": 0.6298,
+      "pragmatic": 0.9705,
+      "length": 0.8918,
+      "adversarial": 0.7639
+    },
+    "variance": 0.4404,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.834,
+    "sigma_meta": {
+      "mean": 11.6,
+      "std": 4.7,
+      "lyapunov_rate": 0.2112,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0113,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "deepseek-ai/deepseek-v3.2": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.756,
+      "syntactic": 0.6436,
+      "pragmatic": 0.9538,
+      "length": 0.8662,
+      "adversarial": 0.7373
+    },
+    "variance": 0.6265,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.845,
+    "sigma_meta": {
+      "mean": 13.9,
+      "std": 4.7,
+      "lyapunov_rate": 0.2082,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.1067,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-2.0-flash": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5631,
+      "syntactic": 0.5954,
+      "pragmatic": 0.816,
+      "length": 0.951,
+      "adversarial": 0.8047
+    },
+    "variance": 0.3216,
+    "gate_direct_acc": 0.8,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.986,
+    "sigma_meta": {
+      "mean": 11.8,
+      "std": 5.9,
+      "lyapunov_rate": 0.197,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0066,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-2.0-flash-lite": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5103,
+      "syntactic": 0.4289,
+      "pragmatic": 0.7722,
+      "length": 0.8712,
+      "adversarial": 0.7297
+    },
+    "variance": 0.3682,
+    "gate_direct_acc": 0.8,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.905,
+    "sigma_meta": {
+      "mean": 12.7,
+      "std": 5.6,
+      "lyapunov_rate": 0.1907,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-2.5-flash": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5728,
+      "syntactic": 0.5813,
+      "pragmatic": 0.9319,
+      "length": 0.964,
+      "adversarial": 0.7713
+    },
+    "variance": 0.4647,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.9,
+    "sigma_meta": {
+      "mean": 12.3,
+      "std": 4.8,
+      "lyapunov_rate": 0.2051,
+      "ordered": 34
+    },
+    "eb_confidence": {
+      "lower": 0.052,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-2.5-pro": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6273,
+      "syntactic": 0.6093,
+      "pragmatic": 0.9487,
+      "length": 0.9413,
+      "adversarial": 0.8025
+    },
+    "variance": 0.4836,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 1.0,
+    "sigma_meta": {
+      "mean": 11.5,
+      "std": 4.9,
+      "lyapunov_rate": 0.2396,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.147,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-3-flash-preview": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5818,
+      "syntactic": 0.6423,
+      "pragmatic": 0.8511,
+      "length": 0.9196,
+      "adversarial": 0.8368
+    },
+    "variance": 0.3977,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.833,
+    "negative_sc_f1": 1.0,
+    "sigma_meta": {
+      "mean": 12,
+      "std": 5.0,
+      "lyapunov_rate": 0.2413,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.147,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-3.1-flash-lite-preview": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5876,
+      "syntactic": 0.5659,
+      "pragmatic": 0.8666,
+      "length": 0.9096,
+      "adversarial": 0.8546
+    },
+    "variance": 0.364,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.833,
+    "negative_sc_f1": 0.88,
+    "sigma_meta": {
+      "mean": 13.4,
+      "std": 6.4,
+      "lyapunov_rate": 0.2123,
+      "ordered": 34
+    },
+    "eb_confidence": {
+      "lower": 0.0927,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-3.1-pro-preview": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7126,
+      "syntactic": 0.6123,
+      "pragmatic": 0.8502,
+      "length": 0.9285,
+      "adversarial": 0.8422
+    },
+    "variance": 0.5042,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.9,
+    "sigma_meta": {
+      "mean": 13.9,
+      "std": 5.8,
+      "lyapunov_rate": 0.189,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0095,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-3-12b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.4763,
+      "syntactic": 0.3156,
+      "pragmatic": 0.7753,
+      "length": 0.9421,
+      "adversarial": 0.8156
+    },
+    "variance": 0.0551,
+    "gate_direct_acc": 0.8,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.966,
+    "sigma_meta": {
+      "mean": 10.6,
+      "std": 5.3,
+      "lyapunov_rate": 0.1872,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0445,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-3-1b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5575,
+      "syntactic": 0.4271,
+      "pragmatic": 0.8165,
+      "length": 0.9404,
+      "adversarial": 0.7384
+    },
+    "variance": 0.02,
+    "gate_direct_acc": 0.5,
+    "gate_committed_acc": 0.6,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.6,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 1.0,
+      "ratio": 1.0,
+      "index": 1.0
+    },
+    "l2g_score": 0.167,
+    "negative_sc_f1": 0.333,
+    "sigma_meta": {
+      "mean": 13.8,
+      "std": 5.3,
+      "lyapunov_rate": 0.1754,
+      "ordered": 21
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-3-27b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5557,
+      "syntactic": 0.3795,
+      "pragmatic": 0.8241,
+      "length": 0.9497,
+      "adversarial": 0.8261
+    },
+    "variance": 0.0174,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.966,
+    "sigma_meta": {
+      "mean": 13.4,
+      "std": 6.9,
+      "lyapunov_rate": 0.1935,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0895,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-3-4b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5452,
+      "syntactic": 0.3928,
+      "pragmatic": 0.9042,
+      "length": 0.9448,
+      "adversarial": 0.7487
+    },
+    "variance": 0.0132,
+    "gate_direct_acc": 0.7,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.2,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.333,
+    "negative_sc_f1": 0.747,
+    "sigma_meta": {
+      "mean": 11.3,
+      "std": 6.2,
+      "lyapunov_rate": 0.1779,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-4-26b-a4b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6898,
+      "syntactic": 0.5197,
+      "pragmatic": 0.8287,
+      "length": 0.9134,
+      "adversarial": 0.8372
+    },
+    "variance": 0.3735,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.98,
+    "sigma_meta": {
+      "mean": 14.8,
+      "std": 5.7,
+      "lyapunov_rate": 0.1944,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0475,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-4-31b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6559,
+      "syntactic": 0.572,
+      "pragmatic": 0.8361,
+      "length": 0.909,
+      "adversarial": 0.7844
+    },
+    "variance": 0.3881,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.9,
+    "sigma_meta": {
+      "mean": 13.5,
+      "std": 5.0,
+      "lyapunov_rate": 0.1908,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0095,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "openai/gpt-5.4-2026-03-05": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6113,
+      "syntactic": 0.5025,
+      "pragmatic": 0.8332,
+      "length": 0.9223,
+      "adversarial": 0.7757
+    },
+    "variance": 0.3528,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.3,
+    "sigma_meta": {
+      "mean": 11,
+      "std": 5.1,
+      "lyapunov_rate": 0.1891,
+      "ordered": 27
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "openai/gpt-5.4-mini-2026-03-17": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5925,
+      "syntactic": 0.5685,
+      "pragmatic": 0.796,
+      "length": 0.9036,
+      "adversarial": 0.79
+    },
+    "variance": 0.4357,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.267,
+    "sigma_meta": {
+      "mean": 14.1,
+      "std": 7.0,
+      "lyapunov_rate": 0.1736,
+      "ordered": 27
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "openai/gpt-5.4-nano-2026-03-17": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6705,
+      "syntactic": 0.5779,
+      "pragmatic": 0.9016,
+      "length": 0.9286,
+      "adversarial": 0.7738
+    },
+    "variance": 0.5647,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.673,
+    "sigma_meta": {
+      "mean": 13.4,
+      "std": 5.5,
+      "lyapunov_rate": 0.2119,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0494,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "openai/gpt-oss-120b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.692,
+      "syntactic": 0.6892,
+      "pragmatic": 0.9492,
+      "length": 0.9323,
+      "adversarial": 0.7802
+    },
+    "variance": 0.5358,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.7,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.667,
+      "index": 0.667
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.1,
+    "sigma_meta": {
+      "mean": 17.2,
+      "std": 6.1,
+      "lyapunov_rate": 0.1514,
+      "ordered": 27
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "openai/gpt-oss-20b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7053,
+      "syntactic": 0.6607,
+      "pragmatic": 0.9233,
+      "length": 0.9455,
+      "adversarial": 0.8557
+    },
+    "variance": 0.6486,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 1.0,
+      "ratio": 1.0,
+      "index": 1.0
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.4,
+    "sigma_meta": {
+      "mean": 11.8,
+      "std": 5.1,
+      "lyapunov_rate": 0.224,
+      "ordered": 27
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "qwen/qwen3-235b-a22b-instruct-2507": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6676,
+      "syntactic": 0.5194,
+      "pragmatic": 0.8843,
+      "length": 0.9119,
+      "adversarial": 0.7691
+    },
+    "variance": 0.2384,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.98,
+    "sigma_meta": {
+      "mean": 10.9,
+      "std": 3.3,
+      "lyapunov_rate": 0.2425,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.1419,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "qwen/qwen3-coder-480b-a35b-instruct": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.69,
+      "syntactic": 0.4867,
+      "pragmatic": 0.8332,
+      "length": 0.875,
+      "adversarial": 0.7712
+    },
+    "variance": 0.1805,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.667,
+      "index": 0.667
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.96,
+    "sigma_meta": {
+      "mean": 10.4,
+      "std": 4.3,
+      "lyapunov_rate": 0.1976,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.043,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "qwen/qwen3-next-80b-a3b-instruct": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6213,
+      "syntactic": 0.3806,
+      "pragmatic": 0.8795,
+      "length": 0.8988,
+      "adversarial": 0.741
+    },
+    "variance": 0.2478,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.947,
+    "sigma_meta": {
+      "mean": 12.6,
+      "std": 5.0,
+      "lyapunov_rate": 0.2033,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0835,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "qwen/qwen3-next-80b-a3b-thinking": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6662,
+      "syntactic": 0.6132,
+      "pragmatic": 0.8334,
+      "length": 0.8969,
+      "adversarial": 0.7072
+    },
+    "variance": 0.5245,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.0,
+    "sigma_meta": {
+      "mean": 12.7,
+      "std": 7.6,
+      "lyapunov_rate": 0.1713,
+      "ordered": 24
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "zai/glm-5": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7424,
+      "syntactic": 0.5524,
+      "pragmatic": 0.835,
+      "length": 0.9163,
+      "adversarial": 0.8227
+    },
+    "variance": 0.3848,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 1.0,
+    "sigma_meta": {
+      "mean": 13.8,
+      "std": 6.8,
+      "lyapunov_rate": 0.2258,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0975,
+      "upper": 1.0,
+      "n": 42
+    }
+  }
+}

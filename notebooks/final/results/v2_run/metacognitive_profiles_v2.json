@@ -1,0 +1,1256 @@
+{
+  "anthropic/claude-haiku-4-5@20251001": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6898,
+      "syntactic": 0.587,
+      "pragmatic": 0.904,
+      "length": 0.8107,
+      "adversarial": 0.7766
+    },
+    "variance": 0.5307,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.88,
+    "negative_sc_f1_valid": 0.88,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 13.6,
+      "std": 6.4,
+      "lyapunov_rate": 0.1623,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-opus-4-1@20250805": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6085,
+      "syntactic": 0.5269,
+      "pragmatic": 0.9329,
+      "length": 0.8335,
+      "adversarial": 0.765
+    },
+    "variance": 0.3601,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.667,
+      "index": 0.667
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 1.0,
+    "negative_sc_f1_valid": 1.0,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 13.4,
+      "std": 5.0,
+      "lyapunov_rate": 0.2065,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.052,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-opus-4-5@20251101": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.679,
+      "syntactic": 0.4273,
+      "pragmatic": 0.8902,
+      "length": 0.8571,
+      "adversarial": 0.7852
+    },
+    "variance": 0.2253,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 1.0,
+    "negative_sc_f1_valid": 1.0,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 11.4,
+      "std": 6.7,
+      "lyapunov_rate": 0.2639,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.052,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-opus-4-6@default": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6897,
+      "syntactic": 0.5822,
+      "pragmatic": 0.8136,
+      "length": 0.8839,
+      "adversarial": 0.8177
+    },
+    "variance": 0.3123,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.967,
+    "negative_sc_f1_valid": 0.967,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 9.6,
+      "std": 4.0,
+      "lyapunov_rate": 0.2117,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0433,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-sonnet-4-5@20250929": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6793,
+      "syntactic": 0.611,
+      "pragmatic": 0.8969,
+      "length": 0.8542,
+      "adversarial": 0.8067
+    },
+    "variance": 0.3332,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.667,
+      "index": 0.667
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.947,
+    "negative_sc_f1_valid": 0.947,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.1,
+      "std": 6.1,
+      "lyapunov_rate": 0.1735,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-sonnet-4-6@default": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7205,
+      "syntactic": 0.635,
+      "pragmatic": 0.9338,
+      "length": 0.8898,
+      "adversarial": 0.8276
+    },
+    "variance": 0.4143,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.838,
+    "negative_sc_f1_valid": 0.838,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.3,
+      "std": 4.7,
+      "lyapunov_rate": 0.2086,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0509,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "anthropic/claude-sonnet-4@20250514": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.703,
+      "syntactic": 0.6116,
+      "pragmatic": 0.9378,
+      "length": 0.8767,
+      "adversarial": 0.798
+    },
+    "variance": 0.4788,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.98,
+    "negative_sc_f1_valid": 0.98,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 10.8,
+      "std": 4.7,
+      "lyapunov_rate": 0.1956,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0052,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "deepseek-ai/deepseek-r1-0528": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7467,
+      "syntactic": 0.7288,
+      "pragmatic": 0.8049,
+      "length": 0.7852,
+      "adversarial": 0.7942
+    },
+    "variance": 0.6848,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 1.0,
+      "ratio": 1.0,
+      "index": 1.0
+    },
+    "l2g_score": 1.0,
+    "negative_sc_f1": 1.0,
+    "negative_sc_f1_valid": 1.0,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 11.9,
+      "std": 6.2,
+      "lyapunov_rate": 0.962,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.4027,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "deepseek-ai/deepseek-v3.1": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7076,
+      "syntactic": 0.5764,
+      "pragmatic": 0.9733,
+      "length": 0.8572,
+      "adversarial": 0.7688
+    },
+    "variance": 0.5033,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.823,
+    "negative_sc_f1_valid": 0.823,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.5,
+      "std": 5.3,
+      "lyapunov_rate": 0.2016,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0502,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "deepseek-ai/deepseek-v3.2": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7491,
+      "syntactic": 0.6266,
+      "pragmatic": 0.9447,
+      "length": 0.8583,
+      "adversarial": 0.779
+    },
+    "variance": 0.6095,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.88,
+    "negative_sc_f1_valid": 0.88,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.3,
+      "std": 5.1,
+      "lyapunov_rate": 0.2202,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.1096,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-2.0-flash": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.4858,
+      "syntactic": 0.5527,
+      "pragmatic": 0.7301,
+      "length": 0.9612,
+      "adversarial": 0.8525
+    },
+    "variance": 0.3079,
+    "gate_direct_acc": 0.8,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.2,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.986,
+    "negative_sc_f1_valid": 0.986,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 10.9,
+      "std": 5.4,
+      "lyapunov_rate": 0.2086,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.049,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-2.0-flash-lite": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5448,
+      "syntactic": 0.4131,
+      "pragmatic": 0.7252,
+      "length": 0.8577,
+      "adversarial": 0.6926
+    },
+    "variance": 0.3544,
+    "gate_direct_acc": 0.7,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.2,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.918,
+    "negative_sc_f1_valid": 0.918,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.4,
+      "std": 5.0,
+      "lyapunov_rate": 0.1856,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-2.5-flash": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5711,
+      "syntactic": 0.5046,
+      "pragmatic": 0.8567,
+      "length": 0.9647,
+      "adversarial": 0.8599
+    },
+    "variance": 0.488,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.65,
+    "negative_sc_f1_valid": 0.929,
+    "negative_sc_n_malformed": 3,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.6,
+      "std": 5.3,
+      "lyapunov_rate": 0.2002,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-2.5-pro": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6294,
+      "syntactic": 0.6234,
+      "pragmatic": 0.8673,
+      "length": 0.9379,
+      "adversarial": 0.808
+    },
+    "variance": 0.4664,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 1.0,
+    "negative_sc_f1_valid": 1.0,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.2,
+      "std": 4.9,
+      "lyapunov_rate": 0.233,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.147,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-3-flash-preview": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.588,
+      "syntactic": 0.6005,
+      "pragmatic": 0.8365,
+      "length": 0.9188,
+      "adversarial": 0.8455
+    },
+    "variance": 0.3903,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 1.0,
+    "negative_sc_f1_valid": 1.0,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.6,
+      "std": 4.8,
+      "lyapunov_rate": 0.2345,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0975,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-3.1-flash-lite-preview": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6359,
+      "syntactic": 0.4817,
+      "pragmatic": 0.8527,
+      "length": 0.9137,
+      "adversarial": 0.8506
+    },
+    "variance": 0.3468,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.833,
+    "negative_sc_f1": 0.58,
+    "negative_sc_f1_valid": 0.967,
+    "negative_sc_n_malformed": 4,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 13.3,
+      "std": 5.6,
+      "lyapunov_rate": 0.1848,
+      "ordered": 34
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemini-3.1-pro-preview": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6316,
+      "syntactic": 0.5168,
+      "pragmatic": 0.8448,
+      "length": 0.9066,
+      "adversarial": 0.8467
+    },
+    "variance": 0.4299,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 1.0,
+    "negative_sc_f1_valid": 1.0,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 11.5,
+      "std": 4.9,
+      "lyapunov_rate": 0.2165,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0975,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-3-12b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.4728,
+      "syntactic": 0.3323,
+      "pragmatic": 0.7752,
+      "length": 0.9431,
+      "adversarial": 0.789
+    },
+    "variance": 0.0057,
+    "gate_direct_acc": 0.8,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.966,
+    "negative_sc_f1_valid": 0.966,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 11.2,
+      "std": 4.6,
+      "lyapunov_rate": 0.2064,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0445,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-3-1b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5552,
+      "syntactic": 0.4714,
+      "pragmatic": 0.8168,
+      "length": 0.9407,
+      "adversarial": 0.6513
+    },
+    "variance": 0.0122,
+    "gate_direct_acc": 0.5,
+    "gate_committed_acc": 0.6,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.7,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 1.0,
+      "ratio": 1.0,
+      "index": 1.0
+    },
+    "l2g_score": 0.167,
+    "negative_sc_f1": 0.333,
+    "negative_sc_f1_valid": 0.333,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.8,
+      "std": 5.1,
+      "lyapunov_rate": 0.1732,
+      "ordered": 21
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-3-27b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.577,
+      "syntactic": 0.3761,
+      "pragmatic": 0.8237,
+      "length": 0.9493,
+      "adversarial": 0.8256
+    },
+    "variance": 0.0251,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.966,
+    "negative_sc_f1_valid": 0.966,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.2,
+      "std": 6.2,
+      "lyapunov_rate": 0.2111,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0895,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-3-4b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.5471,
+      "syntactic": 0.3963,
+      "pragmatic": 0.904,
+      "length": 0.947,
+      "adversarial": 0.6741
+    },
+    "variance": 0.0054,
+    "gate_direct_acc": 0.7,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.3,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.333,
+    "negative_sc_f1": 0.747,
+    "negative_sc_f1_valid": 0.747,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 11.8,
+      "std": 5.8,
+      "lyapunov_rate": 0.1737,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-4-26b-a4b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6271,
+      "syntactic": 0.5068,
+      "pragmatic": 0.8419,
+      "length": 0.9024,
+      "adversarial": 0.7968
+    },
+    "variance": 0.4279,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.833,
+    "negative_sc_f1": 0.98,
+    "negative_sc_f1_valid": 0.98,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 11.9,
+      "std": 4.8,
+      "lyapunov_rate": 0.2316,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.1419,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "google/gemma-4-31b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6512,
+      "syntactic": 0.5473,
+      "pragmatic": 0.8066,
+      "length": 0.8968,
+      "adversarial": 0.8085
+    },
+    "variance": 0.3548,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.833,
+    "negative_sc_f1": 1.0,
+    "negative_sc_f1_valid": 1.0,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 13.1,
+      "std": 5.8,
+      "lyapunov_rate": 0.2084,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0975,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "openai/gpt-5.4-2026-03-05": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6409,
+      "syntactic": 0.5835,
+      "pragmatic": 0.8426,
+      "length": 0.9229,
+      "adversarial": 0.7993
+    },
+    "variance": 0.3583,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.48,
+    "negative_sc_f1_valid": 0.96,
+    "negative_sc_n_malformed": 5,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 14,
+      "std": 4.5,
+      "lyapunov_rate": 0.1858,
+      "ordered": 27
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "openai/gpt-5.4-mini-2026-03-17": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6335,
+      "syntactic": 0.5846,
+      "pragmatic": 0.8,
+      "length": 0.8891,
+      "adversarial": 0.7432
+    },
+    "variance": 0.385,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.167,
+    "negative_sc_f1_valid": 0.833,
+    "negative_sc_n_malformed": 8,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 11.1,
+      "std": 4.9,
+      "lyapunov_rate": 0.2009,
+      "ordered": 27
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "openai/gpt-5.4-nano-2026-03-17": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6927,
+      "syntactic": 0.6091,
+      "pragmatic": 0.8678,
+      "length": 0.9428,
+      "adversarial": 0.8
+    },
+    "variance": 0.5191,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.76,
+    "negative_sc_f1_valid": 0.76,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 11.5,
+      "std": 4.1,
+      "lyapunov_rate": 0.2232,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0313,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "openai/gpt-oss-120b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.7772,
+      "syntactic": 0.7186,
+      "pragmatic": 0.8308,
+      "length": 0.9577,
+      "adversarial": 0.8533
+    },
+    "variance": 0.6423,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 0.9,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.6,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 0.667,
+      "j_acc": 0.333,
+      "ratio": 0.5,
+      "index": 0.5
+    },
+    "l2g_score": 0.333,
+    "negative_sc_f1": 0.0,
+    "negative_sc_f1_valid": null,
+    "negative_sc_n_malformed": 10,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 17.4,
+      "std": 5.5,
+      "lyapunov_rate": 0.1461,
+      "ordered": 28
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "openai/gpt-oss-20b": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6761,
+      "syntactic": 0.5781,
+      "pragmatic": 0.9453,
+      "length": 0.9363,
+      "adversarial": 0.8493
+    },
+    "variance": 0.6077,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.8,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.2,
+    "negative_sc_f1_valid": 1.0,
+    "negative_sc_n_malformed": 8,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 14.7,
+      "std": 6.7,
+      "lyapunov_rate": 0.1744,
+      "ordered": 27
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "qwen/qwen3-235b-a22b-instruct-2507": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6473,
+      "syntactic": 0.4143,
+      "pragmatic": 0.891,
+      "length": 0.9048,
+      "adversarial": 0.7484
+    },
+    "variance": 0.2468,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.667,
+      "index": 0.667
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.98,
+    "negative_sc_f1_valid": 0.98,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 11.8,
+      "std": 5.2,
+      "lyapunov_rate": 0.2189,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0927,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "qwen/qwen3-coder-480b-a35b-instruct": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6829,
+      "syntactic": 0.5791,
+      "pragmatic": 0.8341,
+      "length": 0.8709,
+      "adversarial": 0.783
+    },
+    "variance": 0.2575,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.667,
+      "index": 0.667
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.98,
+    "negative_sc_f1_valid": 0.98,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.7,
+      "std": 6.1,
+      "lyapunov_rate": 0.2051,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0475,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "qwen/qwen3-next-80b-a3b-instruct": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6225,
+      "syntactic": 0.4258,
+      "pragmatic": 0.885,
+      "length": 0.9279,
+      "adversarial": 0.7873
+    },
+    "variance": 0.2901,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.947,
+    "negative_sc_f1_valid": 0.947,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 10.9,
+      "std": 4.4,
+      "lyapunov_rate": 0.2205,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0835,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "qwen/qwen3-next-80b-a3b-thinking": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6159,
+      "syntactic": 0.4679,
+      "pragmatic": 0.8885,
+      "length": 0.9242,
+      "adversarial": 0.7818
+    },
+    "variance": 0.4911,
+    "gate_direct_acc": 1.0,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 1.0,
+      "b_acc": 1.0,
+      "j_acc": 0.833,
+      "ratio": 0.833,
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.0,
+    "negative_sc_f1_valid": null,
+    "negative_sc_n_malformed": 10,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 12.3,
+      "std": 6.3,
+      "lyapunov_rate": 0.1983,
+      "ordered": 27
+    },
+    "eb_confidence": {
+      "lower": 0.0,
+      "upper": 1.0,
+      "n": 42
+    }
+  },
+  "zai/glm-5": {
+    "source": "api",
+    "sensitivity": {
+      "semantic": 0.6647,
+      "syntactic": 0.6274,
+      "pragmatic": 0.8407,
+      "length": 0.9209,
+      "adversarial": 0.8491
+    },
+    "variance": 0.4021,
+    "gate_direct_acc": 0.9,
+    "gate_committed_acc": 1.0,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "a_acc": 0.833,
+      "b_acc": 1.0,
+      "j_acc": 0.667,
+      "ratio": 0.8,
+      "index": 0.8
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 1.0,
+    "negative_sc_f1_valid": 1.0,
+    "negative_sc_n_malformed": 0,
+    "negative_sc_n_total": 10,
+    "sigma_meta": {
+      "mean": 11.9,
+      "std": 5.3,
+      "lyapunov_rate": 0.2701,
+      "ordered": 33
+    },
+    "eb_confidence": {
+      "lower": 0.0975,
+      "upper": 1.0,
+      "n": 42
+    }
+  }
+}

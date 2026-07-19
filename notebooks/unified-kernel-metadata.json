@@ -1,0 +1,14 @@
+{
+  "id": "rohanvinaik/unified-metacognitive-collection",
+  "title": "Unified Metacognitive Collection",
+  "code_file": "unified_collection.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "rohanvinaik/hf-models-metacognitive",
+    "rohanvinaik/gguf-models-metacognitive"
+  ]
+}

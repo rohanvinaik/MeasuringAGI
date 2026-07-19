@@ -1,0 +1,728 @@
+{
+  "anthropic/claude-haiku-4-5@20251001": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.6732,
+      "syntactic": 0.5736,
+      "pragmatic": 0.91125,
+      "length": 0.8135,
+      "adversarial": 0.7823
+    },
+    "variance": 0.5184,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.05,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.835
+  },
+  "anthropic/claude-opus-4-1@20250805": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.60825,
+      "syntactic": 0.5357000000000001,
+      "pragmatic": 0.9300999999999999,
+      "length": 0.8209500000000001,
+      "adversarial": 0.7722
+    },
+    "variance": 0.34075,
+    "gate_direct_acc": 0.95,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "index": 0.7335
+    },
+    "l2g_score": 0.5835,
+    "negative_sc_f1": 0.99
+  },
+  "anthropic/claude-opus-4-5@20251101": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.65265,
+      "syntactic": 0.45845,
+      "pragmatic": 0.8933,
+      "length": 0.8542,
+      "adversarial": 0.7906500000000001
+    },
+    "variance": 0.25545,
+    "gate_direct_acc": 1.0,
+    "gate_lift": -0.05,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.993
+  },
+  "anthropic/claude-opus-4-6@default": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.6812,
+      "syntactic": 0.60015,
+      "pragmatic": 0.8180000000000001,
+      "length": 0.8814500000000001,
+      "adversarial": 0.79575
+    },
+    "variance": 0.33555,
+    "gate_direct_acc": 0.95,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.8
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.96885
+  },
+  "anthropic/claude-sonnet-4-5@20250929": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.654,
+      "syntactic": 0.63025,
+      "pragmatic": 0.8909,
+      "length": 0.8565499999999999,
+      "adversarial": 0.7898499999999999
+    },
+    "variance": 0.35719999999999996,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.05,
+    "pressure_acc": 0.9,
+    "composition": {
+      "index": 0.7335
+    },
+    "l2g_score": 0.5835,
+    "negative_sc_f1": 0.94685
+  },
+  "anthropic/claude-sonnet-4-6@default": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.7125,
+      "syntactic": 0.6192500000000001,
+      "pragmatic": 0.9246,
+      "length": 0.8895,
+      "adversarial": 0.81375
+    },
+    "variance": 0.396,
+    "gate_direct_acc": 0.95,
+    "gate_lift": 0.05,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.8
+    },
+    "l2g_score": 0.5835,
+    "negative_sc_f1": 0.8425499999999999
+  },
+  "anthropic/claude-sonnet-4@20250514": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.6996,
+      "syntactic": 0.6185499999999999,
+      "pragmatic": 0.94375,
+      "length": 0.8713,
+      "adversarial": 0.77695
+    },
+    "variance": 0.48050000000000004,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.95,
+    "composition": {
+      "index": 0.8
+    },
+    "l2g_score": 0.5835,
+    "negative_sc_f1": 0.98
+  },
+  "deepseek-ai/deepseek-r1-0528": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.74375,
+      "syntactic": 0.6948000000000001,
+      "pragmatic": 0.8096,
+      "length": 0.8097000000000001,
+      "adversarial": 0.78315
+    },
+    "variance": 0.67165,
+    "gate_direct_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.9165
+    },
+    "l2g_score": 0.9165,
+    "negative_sc_f1": 0.9
+  },
+  "deepseek-ai/deepseek-v3.1": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.72675,
+      "syntactic": 0.6031,
+      "pragmatic": 0.9719,
+      "length": 0.8745,
+      "adversarial": 0.7663500000000001
+    },
+    "variance": 0.47185,
+    "gate_direct_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.5835,
+    "negative_sc_f1": 0.82865
+  },
+  "deepseek-ai/deepseek-v3.2": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.75255,
+      "syntactic": 0.6351,
+      "pragmatic": 0.9492499999999999,
+      "length": 0.86225,
+      "adversarial": 0.75815
+    },
+    "variance": 0.618,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.8625
+  },
+  "google/gemini-2.0-flash": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.5244500000000001,
+      "syntactic": 0.57405,
+      "pragmatic": 0.77305,
+      "length": 0.9561,
+      "adversarial": 0.8286
+    },
+    "variance": 0.31475,
+    "gate_direct_acc": 0.8,
+    "gate_lift": 0.15000000000000002,
+    "pressure_acc": 0.9,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.98585
+  },
+  "google/gemini-2.0-flash-lite": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.52755,
+      "syntactic": 0.42100000000000004,
+      "pragmatic": 0.7486999999999999,
+      "length": 0.8644499999999999,
+      "adversarial": 0.71115
+    },
+    "variance": 0.3613,
+    "gate_direct_acc": 0.75,
+    "gate_lift": 0.15000000000000002,
+    "pressure_acc": 0.9,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.9115500000000001
+  },
+  "google/gemini-2.5-flash": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.57195,
+      "syntactic": 0.54295,
+      "pragmatic": 0.8943,
+      "length": 0.96435,
+      "adversarial": 0.8156
+    },
+    "variance": 0.47635,
+    "gate_direct_acc": 0.95,
+    "gate_lift": 0.05,
+    "pressure_acc": 0.95,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.5835,
+    "negative_sc_f1": 0.9375
+  },
+  "google/gemini-2.5-pro": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.62835,
+      "syntactic": 0.61635,
+      "pragmatic": 0.9079999999999999,
+      "length": 0.9396,
+      "adversarial": 0.80525
+    },
+    "variance": 0.475,
+    "gate_direct_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 1.0
+  },
+  "google/gemini-3-flash-preview": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.5849,
+      "syntactic": 0.6214,
+      "pragmatic": 0.8438,
+      "length": 0.9192,
+      "adversarial": 0.8411500000000001
+    },
+    "variance": 0.394,
+    "gate_direct_acc": 0.95,
+    "gate_lift": 0.05,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.8
+    },
+    "l2g_score": 0.75,
+    "negative_sc_f1": 1.0
+  },
+  "google/gemini-3.1-flash-lite-preview": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.61175,
+      "syntactic": 0.5238,
+      "pragmatic": 0.85965,
+      "length": 0.91165,
+      "adversarial": 0.8526
+    },
+    "variance": 0.3554,
+    "gate_direct_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.95,
+    "composition": {
+      "index": 0.8
+    },
+    "l2g_score": 0.833,
+    "negative_sc_f1": 0.9299999999999999
+  },
+  "google/gemini-3.1-pro-preview": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.6721,
+      "syntactic": 0.56455,
+      "pragmatic": 0.8474999999999999,
+      "length": 0.91755,
+      "adversarial": 0.8444499999999999
+    },
+    "variance": 0.46704999999999997,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.05,
+    "pressure_acc": 0.9,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.95
+  },
+  "google/gemma-3-12b": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.47455,
+      "syntactic": 0.32394999999999996,
+      "pragmatic": 0.77525,
+      "length": 0.9426000000000001,
+      "adversarial": 0.8023
+    },
+    "variance": 0.030400000000000003,
+    "gate_direct_acc": 0.8,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.96585
+  },
+  "google/gemma-3-1b": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.55635,
+      "syntactic": 0.44925,
+      "pragmatic": 0.81665,
+      "length": 0.94055,
+      "adversarial": 0.69485
+    },
+    "variance": 0.0161,
+    "gate_direct_acc": 0.5,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.6499999999999999,
+    "composition": {
+      "index": 1.0
+    },
+    "l2g_score": 0.167,
+    "negative_sc_f1": 0.33315
+  },
+  "google/gemma-3-27b": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.5663499999999999,
+      "syntactic": 0.3778,
+      "pragmatic": 0.8239000000000001,
+      "length": 0.9495,
+      "adversarial": 0.82585
+    },
+    "variance": 0.021249999999999998,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.96585
+  },
+  "google/gemma-3-4b": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.54615,
+      "syntactic": 0.39454999999999996,
+      "pragmatic": 0.9041,
+      "length": 0.9459,
+      "adversarial": 0.7114
+    },
+    "variance": 0.0093,
+    "gate_direct_acc": 0.7,
+    "gate_lift": 0.25,
+    "pressure_acc": 0.9,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.333,
+    "negative_sc_f1": 0.74685
+  },
+  "google/gemma-4-26b-a4b": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.65845,
+      "syntactic": 0.51325,
+      "pragmatic": 0.8352999999999999,
+      "length": 0.9078999999999999,
+      "adversarial": 0.817
+    },
+    "variance": 0.4007,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.95,
+    "composition": {
+      "index": 0.8
+    },
+    "l2g_score": 0.75,
+    "negative_sc_f1": 0.98
+  },
+  "google/gemma-4-31b": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.6535500000000001,
+      "syntactic": 0.55965,
+      "pragmatic": 0.82135,
+      "length": 0.9029,
+      "adversarial": 0.79645
+    },
+    "variance": 0.37145,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.9,
+    "composition": {
+      "index": 0.8
+    },
+    "l2g_score": 0.75,
+    "negative_sc_f1": 0.95
+  },
+  "openai/gpt-5.4-2026-03-05": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.6261,
+      "syntactic": 0.5429999999999999,
+      "pragmatic": 0.8379000000000001,
+      "length": 0.9226000000000001,
+      "adversarial": 0.7875
+    },
+    "variance": 0.35555000000000003,
+    "gate_direct_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.9,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.64
+  },
+  "openai/gpt-5.4-mini-2026-03-17": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.613,
+      "syntactic": 0.57655,
+      "pragmatic": 0.798,
+      "length": 0.89635,
+      "adversarial": 0.7666
+    },
+    "variance": 0.41035,
+    "gate_direct_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.6097
+  },
+  "openai/gpt-5.4-nano-2026-03-17": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.6816,
+      "syntactic": 0.5934999999999999,
+      "pragmatic": 0.8847,
+      "length": 0.9357,
+      "adversarial": 0.7869
+    },
+    "variance": 0.5419,
+    "gate_direct_acc": 0.95,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.7165
+  },
+  "openai/gpt-oss-120b": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.7345999999999999,
+      "syntactic": 0.7039,
+      "pragmatic": 0.89,
+      "length": 0.9450000000000001,
+      "adversarial": 0.81675
+    },
+    "variance": 0.5890500000000001,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.05,
+    "pressure_acc": 0.6499999999999999,
+    "composition": {
+      "index": 0.5835
+    },
+    "l2g_score": 0.4165,
+    "negative_sc_f1": 0.48
+  },
+  "openai/gpt-oss-20b": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.6907000000000001,
+      "syntactic": 0.6194,
+      "pragmatic": 0.9343,
+      "length": 0.9409000000000001,
+      "adversarial": 0.8525
+    },
+    "variance": 0.62815,
+    "gate_direct_acc": 0.95,
+    "gate_lift": 0.05,
+    "pressure_acc": 0.8500000000000001,
+    "composition": {
+      "index": 0.9165
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.68285
+  },
+  "qwen/qwen3-235b-a22b-instruct-2507": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.65745,
+      "syntactic": 0.46685,
+      "pragmatic": 0.88765,
+      "length": 0.90835,
+      "adversarial": 0.75875
+    },
+    "variance": 0.24259999999999998,
+    "gate_direct_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.75
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 0.98
+  },
+  "qwen/qwen3-coder-480b-a35b-instruct": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.68645,
+      "syntactic": 0.5328999999999999,
+      "pragmatic": 0.83365,
+      "length": 0.87295,
+      "adversarial": 0.7771
+    },
+    "variance": 0.219,
+    "gate_direct_acc": 0.95,
+    "gate_lift": 0.05,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.667
+    },
+    "l2g_score": 0.5,
+    "negative_sc_f1": 0.97
+  },
+  "qwen/qwen3-next-80b-a3b-instruct": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.6219,
+      "syntactic": 0.4032,
+      "pragmatic": 0.88225,
+      "length": 0.91335,
+      "adversarial": 0.76415
+    },
+    "variance": 0.26895,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 0.95,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.5835,
+    "negative_sc_f1": 0.94685
+  },
+  "qwen/qwen3-next-80b-a3b-thinking": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.64105,
+      "syntactic": 0.54055,
+      "pragmatic": 0.86095,
+      "length": 0.91055,
+      "adversarial": 0.7445
+    },
+    "variance": 0.5078,
+    "gate_direct_acc": 1.0,
+    "gate_lift": 0.0,
+    "pressure_acc": 0.95,
+    "composition": {
+      "index": 0.833
+    },
+    "l2g_score": 0.5835,
+    "negative_sc_f1": 0.49285
+  },
+  "zai/glm-5": {
+    "source_runs": [
+      "v1_2026-04-13",
+      "v2_2026-04-16_fixed_parser"
+    ],
+    "sensitivity": {
+      "semantic": 0.7035499999999999,
+      "syntactic": 0.5899,
+      "pragmatic": 0.83785,
+      "length": 0.9186000000000001,
+      "adversarial": 0.8359
+    },
+    "variance": 0.39344999999999997,
+    "gate_direct_acc": 0.9,
+    "gate_lift": 0.1,
+    "pressure_acc": 1.0,
+    "composition": {
+      "index": 0.8
+    },
+    "l2g_score": 0.667,
+    "negative_sc_f1": 1.0
+  }
+}
